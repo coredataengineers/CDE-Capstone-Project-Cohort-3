@@ -1,8 +1,13 @@
 # BUSINESS SCENARIO
+
 `Client`: CDEBite
-`Headquarters`: Valencia, Spain
+
+`Headquarters`: Lisbon, Portugal
+
 `Engineering Role`: Consulting Data Engineer
+
 `Objective`: Unified Multi-Source Ingestion & Dimensional Analytics Modeling in the On-Demand Food Delivery Domain
+
 
 Headquartered in Valencia, Spain, `CDEBite` is an on-demand `food delivery platform` that connects customers browsing menus on its mobile and web apps with local restaurants and couriers across Lisbon, Porto, Braga, and Coimbra in Portugal.
 
