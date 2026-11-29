@@ -137,7 +137,7 @@ Derive any insights from the Data Set, and any recommendations on what `CDEBite`
   - e.t.c.
 
 A `Power Point` or something similar for presentation of the entire project to the management.
-Project submission will close on the `To Be Added Later`.
+Project submission will close on the `23rd of December, 2026`.
 
 Github link should be submitted via the link [HERE]().
 
