@@ -19,21 +19,33 @@ shifts as (
 ),
 
 courier_rates as (
-    select courier_id, avg(base_hourly_rate) as avg_rate, avg(peak_bonus_per_order) as avg_bonus
-    from shifts group by courier_id
+    select
+        courier_id,
+        avg(base_hourly_rate) as avg_rate,
+        avg(peak_bonus_per_order) as avg_bonus
+    from shifts
+    group by courier_id
 ),
 
 overall_rate as (
-    select avg(base_hourly_rate) as avg_rate, avg(peak_bonus_per_order) as avg_bonus from shifts
+    select
+        avg(base_hourly_rate) as avg_rate,
+        avg(peak_bonus_per_order) as avg_bonus
+    from shifts
 ),
 
 matched as (
-    select o.order_id, s.shift_id, s.base_hourly_rate, s.peak_bonus_per_order
+    select
+        o.order_id,
+        s.shift_id,
+        s.base_hourly_rate,
+        s.peak_bonus_per_order
     from orders as o
     inner join shifts as s
-        on o.courier_id = s.courier_id
-        and o.picked_up_local >= s.shift_start_local
-        and o.picked_up_local < s.shift_end_local
+        on
+            o.courier_id = s.courier_id
+            and o.picked_up_local >= s.shift_start_local
+            and o.picked_up_local < s.shift_end_local
     qualify row_number() over (partition by o.order_id order by s.shift_start_local) = 1
 ),
 
