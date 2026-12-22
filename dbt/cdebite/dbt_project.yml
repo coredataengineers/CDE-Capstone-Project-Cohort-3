@@ -16,7 +16,7 @@ vars:
   discount_funded_by_platform_pct: 1.0   # 1.0 = CDEBite pays the whole discount
   business_timezone: "Europe/Lisbon"     # sheets + reporting are in Lisbon local time
   peak_hours: [12, 13, 19, 20, 21]       # Lisbon local hours counted as peak (12:00-13:59, 19:00-21:59)
-  late_threshold_mins: 45                # placeholder until the late_delivery ticket analysis
+  late_threshold_mins: 56               # slowest 25% of deliveries (p75 = 56 min, Oct 2026)
 
 models:
   cdebite:
