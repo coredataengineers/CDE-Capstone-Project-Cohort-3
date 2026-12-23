@@ -1,0 +1,272 @@
+name: CDEBite CI/CD Pipeline
+
+# When GitHub should run our workflow.
+on:
+  push:
+    branches:
+      - main
+      - "feature/**"
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+# Default repository permissions.
+permissions:
+  contents: read
+
+jobs:
+
+  # JOB 1: Python and dbt validation.
+  python-and-dbt:
+    name: Python and dbt Validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up uv and Python
+        uses: astral-sh/setup-uv@v10.4.0
+        with:
+          version: "0.13.13"
+          python-version: "3.13"
+          enable-cache: true
+
+      # Install our project's dependencies.
+      - name: Install project dependencies
+        run: uv sync --locked
+
+      # Check Python code quality.
+      - name: Run Ruff
+        run: uv run --locked ruff check src/ tests/ scripts/ airflow/dags/
+
+      # Run Python tests.
+      - name: Run Pytest
+        run: uv run --locked pytest -q -rs tests/
+
+      # Create a temporary dbt profile for offline validation.
+      - name: Create temporary dbt profile
+        run: |
+          mkdir -p "$RUNNER_TEMP/dbt"
+
+          cat > "$RUNNER_TEMP/dbt/profiles.yml" <<'EOF'
+          cdebite:
+            target: production
+            outputs:
+              production:
+                type: snowflake
+                account: ci-placeholder
+                user: CI_USER
+                password: placeholder
+                role: CDEBITE_DBT_ROLE
+                warehouse: CDEBITE_WH
+                database: CDEBITE_DB
+                schema: STAGING
+                threads: 4
+          EOF
+
+      - name: Install dbt packages
+        working-directory: dbt/cdebite
+        run: uv run --locked dbt deps --profiles-dir "$RUNNER_TEMP/dbt"
+
+      - name: Validate dbt project
+        working-directory: dbt/cdebite
+        run: uv run --locked dbt parse --profiles-dir "$RUNNER_TEMP/dbt"
+
+
+  # JOB 2: Terraform infrastructure validation.
+  terraform:
+    name: Terraform Validation (${{ matrix.directory }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    strategy:
+      fail-fast: false
+      matrix:
+        directory:
+          - terraform/aws
+          - terraform/google
+          - terraform/snowflake
+          - terraform/state_bucket
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install Terraform
+        uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_version: "1.17.3"
+
+      - name: Check Terraform formatting
+        working-directory: ${{ matrix.directory }}
+        run: terraform fmt -check -recursive
+
+      # Download providers without connecting to remote state.
+      - name: Initialize Terraform
+        working-directory: ${{ matrix.directory }}
+        run: terraform init -backend=false -input=false
+
+      # Generate temporary RSA keys for offline validation.
+      - name: Generate temporary Snowflake RSA keys
+        if: matrix.directory == 'terraform/snowflake'
+        run: |
+          umask 077
+
+          KEY_DIR="$HOME/.config/cdebite/keys"
+          mkdir -p "$KEY_DIR"
+
+          openssl genpkey \
+            -algorithm RSA \
+            -pkeyopt rsa_keygen_bits:2048 \
+            -out "$KEY_DIR/cdebite_terraform_key.p8"
+
+          TEMP_DIR=$(mktemp -d)
+          trap 'rm -rf "$TEMP_DIR"' EXIT
+
+          for service in pipeline dbt; do
+
+            openssl genpkey \
+              -algorithm RSA \
+              -pkeyopt rsa_keygen_bits:2048 \
+              -out "$TEMP_DIR/${service}.p8"
+
+            openssl pkey \
+              -in "$TEMP_DIR/${service}.p8" \
+              -pubout \
+              -out "$KEY_DIR/cdebite_${service}_key.pub"
+
+          done
+
+          echo "Temporary Snowflake validation keys created"
+
+      - name: Validate Terraform
+        working-directory: ${{ matrix.directory }}
+        run: terraform validate -no-color
+
+
+  # JOB 3: Check Git history for exposed secrets.
+  security:
+    name: Secret Detection
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout full Git history
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Run Gitleaks
+        run: |
+          docker run --rm \
+            --network none \
+            --user "$(id -u):$(id -g)" \
+            -v "$PWD:/repo:ro" \
+            ghcr.io/gitleaks/gitleaks:v8.30.1 \
+            git /repo --redact=100 --log-opts="--all"
+
+
+  # JOB 4: Build, test and publish our Docker image.
+  docker-delivery:
+    name: Docker Build and Continuous Delivery
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    # Wait for all CI checks to pass.
+    needs:
+      - python-and-dbt
+      - terraform
+      - security
+
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      # Build the CDEBite Docker image.
+      - name: Build Docker image
+        run: |
+          docker build \
+            --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --tag cdebite-airflow:ci \
+            .
+
+      # Verify that application dependencies are available.
+      - name: Test container dependencies
+        run: |
+          docker run --rm \
+            --entrypoint /opt/cdebite/.venv/bin/python \
+            cdebite-airflow:ci \
+            -c "import cdebite, boto3, psycopg, pyarrow, snowflake.connector; print('All pipeline dependencies available')"
+
+      # Verify that Apache Airflow is installed.
+      - name: Test Airflow installation
+        run: |
+          docker run --rm \
+            --entrypoint airflow \
+            cdebite-airflow:ci \
+            version
+
+      # Verify that dbt is installed.
+      - name: Test dbt installation
+        run: |
+          docker run --rm \
+            --entrypoint /opt/cdebite/.venv/bin/dbt \
+            cdebite-airflow:ci \
+            --version
+
+      # Confirm that our DAG and standalone scripts are packaged.
+      - name: Verify packaged pipeline files
+        run: |
+          docker run --rm \
+            --entrypoint bash \
+            cdebite-airflow:ci \
+            -ec '
+              test -f /opt/airflow/dags/cdebite_pipeline.py
+              test -f /opt/cdebite/scripts/load_snowflake.py
+              test -f /opt/cdebite/load_snowflake.py
+              test -f /opt/cdebite/dbt/cdebite/dbt_project.yml
+
+              echo "Airflow DAG packaged successfully"
+              echo "Pipeline scripts packaged successfully"
+              echo "dbt project packaged successfully"
+            '
+
+      # Authenticate with GitHub Container Registry.
+      # Only publish when code reaches the main branch.
+      - name: Login to GitHub Container Registry
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "$GHCR_TOKEN" | docker login ghcr.io \
+            --username "$GITHUB_ACTOR" \
+            --password-stdin
+
+      # Publish the tested Docker image.
+      - name: Publish Docker image
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          IMAGE="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/cdebite-airflow"
+
+          docker tag cdebite-airflow:ci "$IMAGE:latest"
+          docker tag cdebite-airflow:ci "$IMAGE:$GITHUB_SHA"
+
+          docker push "$IMAGE:$GITHUB_SHA"
+          docker push "$IMAGE:latest"

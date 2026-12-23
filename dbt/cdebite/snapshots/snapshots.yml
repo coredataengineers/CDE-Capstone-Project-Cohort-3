@@ -1,0 +1,30 @@
+snapshots:
+  - name: restaurant_commission_snapshot
+    relation: ref('int_restaurant_commission_contracts_current')
+    description: Historical versions of restaurant commission contracts.
+
+    config:
+      schema: SNAPSHOTS
+      unique_key: contract_id
+      strategy: check
+      check_cols:
+        - restaurant_id
+        - commission_pct
+        - onboarding_fee
+        - effective_from
+        - effective_to
+
+  - name: restaurant_snapshot
+    relation: ref('int_restaurants_current')
+    description: Historical versions of restaurant business attributes.
+
+    config:
+      schema: SNAPSHOTS
+      unique_key: restaurant_id
+      strategy: check
+      check_cols:
+        - restaurant_name
+        - cuisine_type
+        - city
+        - avg_prep_time_mins
+        - is_active

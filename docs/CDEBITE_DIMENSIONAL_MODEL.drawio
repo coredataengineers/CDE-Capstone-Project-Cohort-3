@@ -1,0 +1,421 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram id="one" name="01 - Facts and dimensions">
+    <mxGraphModel dx="3501" dy="1151" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1770" pageHeight="1110" background="#F8FAFC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=30;fontColor=#173B63;fontStyle=1;spacing=4;" value="CDEBite | Dimensional model" vertex="1">
+          <mxGeometry height="50" width="1680" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#334155;fontStyle=0;spacing=4;" value="Snowflake MARTS schema  •  Blue = dimension  •  Orange = fact  •  Dashed lines = matching columns, not enforced foreign keys" vertex="1">
+          <mxGeometry height="32" width="1680" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="345" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="users_title" parent="users" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="DIM_USERS" vertex="1">
+          <mxGeometry height="44" width="345" as="geometry" />
+        </mxCell>
+        <mxCell id="users_row0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per user" vertex="1">
+          <mxGeometry height="30" width="345" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="users_row1" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: user_id" vertex="1">
+          <mxGeometry height="30" width="345" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="users_row2" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="city, signup_at, account_status" vertex="1">
+          <mxGeometry height="30" width="345" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="rest" parent="1" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="345" x="40" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="rest_title" parent="rest" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="DIM_RESTAURANTS" vertex="1">
+          <mxGeometry height="44" width="345" as="geometry" />
+        </mxCell>
+        <mxCell id="rest_row0" parent="rest" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per restaurant" vertex="1">
+          <mxGeometry height="30" width="345" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="rest_row1" parent="rest" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: restaurant_id" vertex="1">
+          <mxGeometry height="30" width="345" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="rest_row2" parent="rest" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="name, cuisine, city, is_active" vertex="1">
+          <mxGeometry height="30" width="345" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers" parent="1" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="345" x="-10" y="597" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_title" parent="couriers" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="DIM_COURIERS" vertex="1">
+          <mxGeometry height="44" width="345" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_row0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per courier" vertex="1">
+          <mxGeometry height="30" width="345" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_row1" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: courier_id" vertex="1">
+          <mxGeometry height="30" width="345" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_row2" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="city, vehicle_type" vertex="1">
+          <mxGeometry height="30" width="345" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="date" parent="1" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="345" x="70" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="date_title" parent="date" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="DIM_DATE" vertex="1">
+          <mxGeometry height="44" width="345" as="geometry" />
+        </mxCell>
+        <mxCell id="date_row0" parent="date" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per order date" vertex="1">
+          <mxGeometry height="30" width="345" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="date_row1" parent="date" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: date_day" vertex="1">
+          <mxGeometry height="30" width="345" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="date_row2" parent="date" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="calendar year, month, day" vertex="1">
+          <mxGeometry height="30" width="345" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" parent="1" style="rounded=1;arcSize=8;fillColor=#FFF4E6;strokeColor=#AA6727;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="300" width="500" x="560" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_title" parent="orders" style="rounded=1;arcSize=8;html=1;fillColor=#AA6727;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="FCT_ORDERS" vertex="1">
+          <mxGeometry height="44" width="500" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_row0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per order" vertex="1">
+          <mxGeometry height="30" width="500" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_row1" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: order_id" vertex="1">
+          <mxGeometry height="30" width="500" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_row2" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="user_id, restaurant_id, courier_id" vertex="1">
+          <mxGeometry height="30" width="500" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_row3" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="order_date, promo_code, order_status" vertex="1">
+          <mxGeometry height="30" width="500" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_row4" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Order amounts, discounts and fees" vertex="1">
+          <mxGeometry height="30" width="500" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_row5" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Payment attempts and successful amount" vertex="1">
+          <mxGeometry height="30" width="500" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_row6" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Refunds, commissions, courier costs" vertex="1">
+          <mxGeometry height="30" width="500" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_row7" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Delivery times and estimated contribution" vertex="1">
+          <mxGeometry height="30" width="500" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="gps" parent="1" style="rounded=1;arcSize=8;fillColor=#FFF4E6;strokeColor=#AA6727;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="180" width="380" x="1350" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_title" parent="gps" style="rounded=1;arcSize=8;html=1;fillColor=#AA6727;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="FCT_DRIVER_GPS_PINGS" vertex="1">
+          <mxGeometry height="44" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_row0" parent="gps" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per unique GPS ping" vertex="1">
+          <mxGeometry height="30" width="380" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_row1" parent="gps" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: ping_id" vertex="1">
+          <mxGeometry height="30" width="380" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_row2" parent="gps" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="courier_id, order_id, ping_timestamp" vertex="1">
+          <mxGeometry height="30" width="380" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_row3" parent="gps" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="location, speed, accuracy, battery" vertex="1">
+          <mxGeometry height="30" width="380" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="tickets" parent="1" style="rounded=1;arcSize=8;fillColor=#FFF4E6;strokeColor=#AA6727;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="180" width="380" x="1350" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="tickets_title" parent="tickets" style="rounded=1;arcSize=8;html=1;fillColor=#AA6727;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="FCT_SUPPORT_TICKETS" vertex="1">
+          <mxGeometry height="44" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="tickets_row0" parent="tickets" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per support ticket" vertex="1">
+          <mxGeometry height="30" width="380" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="tickets_row1" parent="tickets" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: ticket_id" vertex="1">
+          <mxGeometry height="30" width="380" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="tickets_row2" parent="tickets" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="order_id, reason, refund_amount" vertex="1">
+          <mxGeometry height="30" width="380" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="tickets_row3" parent="tickets" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="status, is_order_matched" vertex="1">
+          <mxGeometry height="30" width="380" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions" parent="1" style="rounded=1;arcSize=8;fillColor=#FFF4E6;strokeColor=#AA6727;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="180" width="380" x="1350" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions_title" parent="sessions" style="rounded=1;arcSize=8;html=1;fillColor=#AA6727;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="FCT_APP_SESSIONS" vertex="1">
+          <mxGeometry height="44" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions_row0" parent="sessions" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per app session" vertex="1">
+          <mxGeometry height="30" width="380" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions_row1" parent="sessions" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: session_id" vertex="1">
+          <mxGeometry height="30" width="380" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions_row2" parent="sessions" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="session_date, event_count" vertex="1">
+          <mxGeometry height="30" width="380" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions_row3" parent="sessions" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Funnel stages and timestamps" vertex="1">
+          <mxGeometry height="30" width="380" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="campaign" parent="1" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="180" width="420" x="500" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="campaign_title" parent="campaign" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="DIM_CAMPAIGNS" vertex="1">
+          <mxGeometry height="44" width="420" as="geometry" />
+        </mxCell>
+        <mxCell id="campaign_row0" parent="campaign" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per campaign/promo record" vertex="1">
+          <mxGeometry height="30" width="420" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="campaign_row1" parent="campaign" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: campaign_promo_id" vertex="1">
+          <mxGeometry height="30" width="420" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="campaign_row2" parent="campaign" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="promo_code, start_date, end_date" vertex="1">
+          <mxGeometry height="30" width="420" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="campaign_row3" parent="campaign" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="discount rules, target_city" vertex="1">
+          <mxGeometry height="30" width="420" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#3979B5;endArrow=ERoneToMany;startArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.12;endFill=0;" target="orders" value="user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="rest" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#3979B5;endArrow=ERoneToMany;startArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.29;endFill=0;" target="orders" value="restaurant_id">
+          <mxGeometry relative="1" x="0.0047" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="couriers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#3979B5;endArrow=ERoneToMany;startArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.62;endFill=0;" target="orders" value="courier_id (optional)">
+          <mxGeometry relative="1" x="0.0024" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="date" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#3979B5;endArrow=ERoneToMany;startArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.91;endFill=0;" target="orders" value="date_day = order_date">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#AA6727;endArrow=ERoneToMany;startArrow=none;exitX=1;exitY=0.13;entryX=0;entryY=0.7;endFill=0;" target="gps" value="order_id">
+          <mxGeometry relative="1" x="0.0028" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#AA6727;endArrow=ERoneToMany;startArrow=none;exitX=1;exitY=0.45;entryX=0;entryY=0.5;endFill=0;" target="tickets" value="order_id">
+          <mxGeometry relative="1" x="0.003" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#001DBC;endArrow=none;startArrow=ERoneToMany;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endFill=0;followTerminals=0;startFill=0;fillColor=#0050ef;" target="campaign" value="promo_code: check dates / matches">
+          <mxGeometry relative="1" x="0.4545" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="couriers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#3979B5;endArrow=classic;startArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=0;endFill=1;" target="gps" value="courier_id">
+          <mxGeometry relative="1" x="-0.0003" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="540" />
+              <mxPoint x="425" y="115" />
+              <mxPoint x="1540" y="115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EKLeg1yLrvi3wnBafBPv-6" edge="1" parent="1" source="metricdate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=ERoneToMany;endFill=0;fillColor=#0050ef;strokeColor=#001DBC;" target="sessions_row0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1235" y="770" />
+              <mxPoint x="1320" y="770" />
+              <mxPoint x="1320" y="728" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="metricdate" parent="1" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="380" x="950" y="843" as="geometry" />
+        </mxCell>
+        <mxCell id="metricdate_title" parent="metricdate" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" value="DIM_METRIC_DATE" vertex="1">
+          <mxGeometry height="46.93333333333333" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="metricdate_row0" parent="metricdate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="One row per calendar date" vertex="1">
+          <mxGeometry height="32" width="380" y="51.2" as="geometry" />
+        </mxCell>
+        <mxCell id="metricdate_row1" parent="metricdate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Key: date_day" vertex="1">
+          <mxGeometry height="32" width="380" y="83.2" as="geometry" />
+        </mxCell>
+        <mxCell id="metricdate_row2" parent="metricdate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" value="Date list for metric queries" vertex="1">
+          <mxGeometry height="32" width="380" y="115.2" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=#334155;fontStyle=0;spacing=4;" value="Important: do not join all facts directly. One order can have many GPS pings or support tickets. Summarize them first to avoid counting the same order several times. Promo codes may match more than one row." vertex="1">
+          <mxGeometry height="90" width="1240" x="40" y="985" as="geometry" />
+        </mxCell>
+        <mxCell id="EKLeg1yLrvi3wnBafBPv-4" edge="1" parent="1" source="metricdate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.947;entryY=1.015;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=ERoneToMany;endFill=0;fillColor=#0050ef;strokeColor=#001DBC;" target="orders">
+          <mxGeometry relative="1" x="-0.0145" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="two" name="02 - Reporting marts and metrics">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1650" pageHeight="1020" background="#F8FAFC">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="CDEBite | Reporting marts and business metrics" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=30;fontColor=#173B63;fontStyle=1;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="45" y="15" width="1550" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="Green arrows show models dbt reads to build reporting tables. Purple boxes show metric definitions and date support." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#334155;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="45" y="65" width="1550" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="o" value="" style="rounded=1;arcSize=8;fillColor=#FFF4E6;strokeColor=#AA6727;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="160" width="370" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="o_title" value="FCT_ORDERS" style="rounded=1;arcSize=8;html=1;fillColor=#AA6727;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="o">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="o_row0" value="One row per order" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="o">
+          <mxGeometry x="0" y="48" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="o_row1" value="Financial and delivery measures" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="o">
+          <mxGeometry x="0" y="78" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dr" value="" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="350" width="370" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_title" value="DIM_RESTAURANTS" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="dr">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_row0" value="One row per restaurant" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="dr">
+          <mxGeometry x="0" y="48" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_row1" value="Restaurant name, city and cuisine" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="dr">
+          <mxGeometry x="0" y="78" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a" value="" style="rounded=1;arcSize=8;fillColor=#FFF4E6;strokeColor=#AA6727;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="550" width="370" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a_title" value="FCT_APP_SESSIONS" style="rounded=1;arcSize=8;html=1;fillColor=#AA6727;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="a">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="a_row0" value="One row per app session" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="a">
+          <mxGeometry x="0" y="48" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a_row1" value="App funnel stages" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="a">
+          <mxGeometry x="0" y="78" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d" value="" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="775" width="370" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="d_title" value="DIM_DATE" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="d">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="d_row0" value="One row per order date" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="d">
+          <mxGeometry x="0" y="48" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d_row1" value="Built from fct_orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="d">
+          <mxGeometry x="0" y="78" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rd" value="" style="rounded=1;arcSize=8;fillColor=#E9F7F4;strokeColor=#177C73;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="575" y="145" width="550" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="rd_title" value="MART_DAILY_RESTAURANT_PERFORMANCE" style="rounded=1;arcSize=8;html=1;fillColor=#177C73;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="rd">
+          <mxGeometry x="0" y="0" width="550" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="rd_row0" value="One row per restaurant and date" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rd">
+          <mxGeometry x="0" y="48" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rd_row1" value="Key: order_date + restaurant_id" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rd">
+          <mxGeometry x="0" y="78" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rd_row2" value="Order totals, delivery times, payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rd">
+          <mxGeometry x="0" y="108" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rd_row3" value="Refunds and contribution estimates" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rd">
+          <mxGeometry x="0" y="138" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rp" value="" style="rounded=1;arcSize=8;fillColor=#E9F7F4;strokeColor=#177C73;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="575" y="395" width="550" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="rp_title" value="MART_PROMO_PERFORMANCE" style="rounded=1;arcSize=8;html=1;fillColor=#177C73;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="rp">
+          <mxGeometry x="0" y="0" width="550" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="rp_row0" value="One row per promo code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rp">
+          <mxGeometry x="0" y="48" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rp_row1" value="Key: promo_code" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rp">
+          <mxGeometry x="0" y="78" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rp_row2" value="Promo order value, discounts, customers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rp">
+          <mxGeometry x="0" y="108" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rp_row3" value="Contribution estimates where available" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rp">
+          <mxGeometry x="0" y="138" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rf" value="" style="rounded=1;arcSize=8;fillColor=#E9F7F4;strokeColor=#177C73;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="575" y="645" width="550" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="rf_title" value="MART_MARKETING_FUNNEL" style="rounded=1;arcSize=8;html=1;fillColor=#177C73;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="rf">
+          <mxGeometry x="0" y="0" width="550" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="rf_row0" value="One row per session date" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rf">
+          <mxGeometry x="0" y="48" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rf_row1" value="Key: session_date" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rf">
+          <mxGeometry x="0" y="78" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rf_row2" value="Sessions at each funnel stage" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rf">
+          <mxGeometry x="0" y="108" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rf_row3" value="Conversion rate" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="rf">
+          <mxGeometry x="0" y="138" width="550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="om" value="" style="rounded=1;arcSize=8;fillColor=#F3EFFF;strokeColor=#7756A8;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="145" width="420" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="om_title" value="Order metrics" style="rounded=1;arcSize=8;html=1;fillColor=#7756A8;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="om">
+          <mxGeometry x="0" y="0" width="420" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="om_row0" value="Based on FCT_ORDERS" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="om">
+          <mxGeometry x="0" y="48" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="om_row1" value="11 defined metrics" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="om">
+          <mxGeometry x="0" y="78" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="om_row2" value="Orders, payments, delivery, contribution" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="om">
+          <mxGeometry x="0" y="108" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sm" value="" style="rounded=1;arcSize=8;fillColor=#F3EFFF;strokeColor=#7756A8;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="400" width="420" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="sm_title" value="App session metrics" style="rounded=1;arcSize=8;html=1;fillColor=#7756A8;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="sm">
+          <mxGeometry x="0" y="0" width="420" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="sm_row0" value="Based on FCT_APP_SESSIONS" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="sm">
+          <mxGeometry x="0" y="48" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sm_row1" value="4 defined metrics" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="sm">
+          <mxGeometry x="0" y="78" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sm_row2" value="Session counts and conversion" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="sm">
+          <mxGeometry x="0" y="108" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="md" value="" style="rounded=1;arcSize=8;fillColor=#EFF6FF;strokeColor=#3979B5;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="655" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="md_title" value="DIM_METRIC_DATE" style="rounded=1;arcSize=8;html=1;fillColor=#3979B5;strokeColor=none;fontColor=#FFFFFF;fontSize=17;fontStyle=1;align=left;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="md">
+          <mxGeometry x="0" y="0" width="420" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="md_row0" value="One row per calendar date" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="md">
+          <mxGeometry x="0" y="48" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="md_row1" value="Date list for metrics (time spine)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=10;fontSize=14;fontColor=#21374C;" vertex="1" parent="md">
+          <mxGeometry x="0" y="78" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#177C73;endArrow=block;endFill=1;exitX=1;exitY=0.2;entryX=0;entryY=0.25;" edge="1" parent="1" source="o" target="rd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" value="restaurant_id join" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#177C73;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.85;" edge="1" parent="1" source="dr" target="rd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#177C73;endArrow=block;endFill=1;exitX=1;exitY=0.8;entryX=0;entryY=0.3;" edge="1" parent="1" source="o" target="rp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#177C73;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="a" target="rf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" value="order dates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=12;fontColor=#334155;labelBackgroundColor=#F8FAFC;strokeColor=#177C73;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="o" target="d">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="220" />
+              <mxPoint x="20" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reportnotes" value="Each reporting table has its own row meaning. The metrics come from the facts, not from the three reporting tables. The date list helps MetricFlow group results by time." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=#334155;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="575" y="885" width="1035" height="86" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

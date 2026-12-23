@@ -1,0 +1,98 @@
+version: 2
+
+models:
+  - name: int_users_current
+    description: "Latest available record per user_id."
+    columns:
+      - name: user_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_restaurants_current
+    description: "Latest available record per restaurant_id."
+    columns:
+      - name: restaurant_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_orders_current
+    description: "Latest available record per order_id."
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_order_items_current
+    description: "Latest available record per order_item_id."
+    columns:
+      - name: order_item_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_payments_current
+    description: "Latest available record per payment_id."
+    columns:
+      - name: payment_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_couriers_current
+    description: "Latest available record per courier_id."
+    columns:
+      - name: courier_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_restaurant_commission_contracts_current
+    description: "Latest available record per contract_id."
+    columns:
+      - name: contract_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_courier_shifts_incentives_current
+    description: "Latest available record per shift_id."
+    columns:
+      - name: shift_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_support_refunds_disputes_current
+    description: "Latest available record per ticket_id."
+    columns:
+      - name: ticket_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_marketing_campaigns_promos_current
+    description: "Latest available record per campaign_promo_id."
+    columns:
+      - name: campaign_promo_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_app_events_current
+    description: "Latest available record per event_id."
+    columns:
+      - name: event_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_driver_gps_pings_current
+    description: "Latest available record per ping_id."
+    columns:
+      - name: ping_id
+        data_tests:
+          - not_null
+          - unique

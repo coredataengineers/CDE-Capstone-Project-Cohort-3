@@ -1,0 +1,37 @@
+# Secrets & Credentials
+.env
+.env.*
+!.env.example
+secrets/
+*.json
+!dbt/**/package-lock.json
+*.pem
+*.key
+
+# Python & uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Terraform state & secret variables
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+
+# Airflow & dbt build artifacts
+logs/
+airflow/logs/
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Additional credentials and Terraform plan artifacts
+*.p8
+.aws/
+*.tfplan
+
+airflow/config/airflow.cfg

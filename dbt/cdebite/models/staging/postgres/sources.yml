@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: postgres
+    description: "Transactional data extracted from Supabase PostgreSQL."
+    database: CDEBITE_DB
+    schema: RAW
+
+    tables:
+      - name: users
+      - name: restaurants
+      - name: orders
+      - name: order_items
+      - name: payments
+      - name: couriers
+

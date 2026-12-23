@@ -1,0 +1,564 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="01 • PostgreSQL physical ERD" id="physical">
+    <mxGraphModel dx="1905" dy="1046" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1520" pageHeight="1060" background="#F8FAFC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=29;fontColor=#173B63;fontStyle=1;spacing=4;" value="CDEBite | PostgreSQL physical ERD" vertex="1">
+          <mxGeometry height="42" width="1430" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=#334155;fontStyle=0;spacing=4;" value="cde_capstone_project  •  6 tables  •  6 primary keys  •  5 foreign keys  •  1 unique constraint" vertex="1">
+          <mxGeometry height="28" width="1440" x="40" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="242" width="330" x="45" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="users_title" connectable="0" parent="users" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="users" vertex="1">
+          <mxGeometry height="40" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="users_0" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="user_id uuid PK" vertex="1">
+          <mxGeometry height="23" width="330" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="users_1" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="full_name varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="users_2" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="email varchar UQ" vertex="1">
+          <mxGeometry height="23" width="330" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="users_3" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="phone_number varchar ?" vertex="1">
+          <mxGeometry height="23" width="330" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="users_4" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="city varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="users_5" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="signup_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="330" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="users_6" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="account_status varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="users_7" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="updated_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="330" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="311" width="330" x="20" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_title" connectable="0" parent="restaurants" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="restaurants" vertex="1">
+          <mxGeometry height="40" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_0" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="restaurant_id uuid PK" vertex="1">
+          <mxGeometry height="23" width="330" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_1" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="restaurant_name varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_2" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="cuisine_type varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_3" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="city varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_4" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="street_address text" vertex="1">
+          <mxGeometry height="23" width="330" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_5" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="latitude numeric ?" vertex="1">
+          <mxGeometry height="23" width="330" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_6" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="longitude numeric ?" vertex="1">
+          <mxGeometry height="23" width="330" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_7" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="avg_prep_time_mins integer ?" vertex="1">
+          <mxGeometry height="23" width="330" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_8" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="is_active boolean" vertex="1">
+          <mxGeometry height="23" width="330" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_9" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="created_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="330" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_10" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="updated_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="330" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="196" width="330" x="45" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_title" connectable="0" parent="couriers" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="couriers" vertex="1">
+          <mxGeometry height="40" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_0" connectable="0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="courier_id uuid PK" vertex="1">
+          <mxGeometry height="23" width="330" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_1" connectable="0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="full_name varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_2" connectable="0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="phone_number varchar ?" vertex="1">
+          <mxGeometry height="23" width="330" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_3" connectable="0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="city varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_4" connectable="0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="vehicle_type varchar" vertex="1">
+          <mxGeometry height="23" width="330" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_5" connectable="0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="created_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="330" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="472" width="365" x="590" y="255.5" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_title" connectable="0" parent="orders" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="orders" vertex="1">
+          <mxGeometry height="40" width="365" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_0" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="order_id uuid PK" vertex="1">
+          <mxGeometry height="23" width="365" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_1" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="user_id uuid FK" vertex="1">
+          <mxGeometry height="23" width="365" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_2" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="restaurant_id uuid FK" vertex="1">
+          <mxGeometry height="23" width="365" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_3" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="delivery_latitude numeric ?" vertex="1">
+          <mxGeometry height="23" width="365" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_4" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="delivery_longitude numeric ?" vertex="1">
+          <mxGeometry height="23" width="365" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_5" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="courier_id uuid FK ?" vertex="1">
+          <mxGeometry height="23" width="365" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_6" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="promo_code varchar ?" vertex="1">
+          <mxGeometry height="23" width="365" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_7" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="order_status varchar" vertex="1">
+          <mxGeometry height="23" width="365" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_8" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="subtotal_amount numeric" vertex="1">
+          <mxGeometry height="23" width="365" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_9" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="delivery_fee numeric" vertex="1">
+          <mxGeometry height="23" width="365" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_10" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="discount_amount numeric" vertex="1">
+          <mxGeometry height="23" width="365" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_11" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="total_amount numeric" vertex="1">
+          <mxGeometry height="23" width="365" y="299" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_12" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="placed_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="365" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_13" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="preparing_at timestamptz ?" vertex="1">
+          <mxGeometry height="23" width="365" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_14" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="picked_up_at timestamptz ?" vertex="1">
+          <mxGeometry height="23" width="365" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_15" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="delivered_at timestamptz ?" vertex="1">
+          <mxGeometry height="23" width="365" y="391" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_16" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="cancelled_at timestamptz ?" vertex="1">
+          <mxGeometry height="23" width="365" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_17" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="updated_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="365" y="437" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="242" width="340" x="1110" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_title" connectable="0" parent="order_items" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="order_items" vertex="1">
+          <mxGeometry height="40" width="340" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_0" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="order_item_id uuid PK" vertex="1">
+          <mxGeometry height="23" width="340" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_1" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="order_id uuid FK" vertex="1">
+          <mxGeometry height="23" width="340" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_2" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="item_name varchar" vertex="1">
+          <mxGeometry height="23" width="340" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_3" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="item_category varchar ?" vertex="1">
+          <mxGeometry height="23" width="340" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_4" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="quantity integer" vertex="1">
+          <mxGeometry height="23" width="340" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_5" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="unit_price numeric" vertex="1">
+          <mxGeometry height="23" width="340" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_6" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="line_total numeric" vertex="1">
+          <mxGeometry height="23" width="340" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_7" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="created_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="340" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="payments" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="288" width="340" x="1110" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_title" connectable="0" parent="payments" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="payments" vertex="1">
+          <mxGeometry height="40" width="340" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_0" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="payment_id uuid PK" vertex="1">
+          <mxGeometry height="23" width="340" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_1" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="order_id uuid FK" vertex="1">
+          <mxGeometry height="23" width="340" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_2" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="payment_method varchar" vertex="1">
+          <mxGeometry height="23" width="340" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_3" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="payment_status varchar" vertex="1">
+          <mxGeometry height="23" width="340" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_4" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="amount numeric" vertex="1">
+          <mxGeometry height="23" width="340" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_5" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="currency char" vertex="1">
+          <mxGeometry height="23" width="340" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_6" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="provider_txn_ref varchar ?" vertex="1">
+          <mxGeometry height="23" width="340" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_7" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="attempt_number integer" vertex="1">
+          <mxGeometry height="23" width="340" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_8" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="created_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="340" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_9" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="updated_at timestamptz" vertex="1">
+          <mxGeometry height="23" width="340" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="u_o" edge="1" parent="1" source="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.15;" target="orders" value="user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_o" edge="1" parent="1" source="restaurants" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.4;" target="orders" value="restaurant_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_o" edge="1" parent="1" source="couriers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.76;" target="orders" value="courier_id (nullable)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o_i" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.22;entryX=0;entryY=0.5;" target="order_items" value="order_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o_p" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.7;entryX=0;entryY=0.5;" target="payments" value="order_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=#334155;fontStyle=1;spacing=4;" value="PK = primary key   |   FK = foreign key   |   UQ = unique constraint   |   ? = nullable" vertex="1">
+          <mxGeometry height="35" width="915" x="560" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#334155;fontStyle=0;spacing=4;" value="Solid links are actual PostgreSQL foreign keys. Users and restaurants are required per order; courier is optional. Each order may have zero or many items/payments under these constraints." vertex="1">
+          <mxGeometry height="75" width="915" x="560" y="900" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 • Unified logical ERD" id="logical">
+    <mxGraphModel dx="2245" dy="1233" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1840" pageHeight="1190" background="#F8FAFC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=29;fontColor=#173B63;fontStyle=1;spacing=4;" value="CDEBite | Unified logical ERD · 12 source entities" vertex="1">
+          <mxGeometry height="43" width="1750" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=#334155;fontStyle=0;spacing=4;" value="PostgreSQL enforced FKs (blue solid)  •  Cross-source matching fields (orange dashed; no database-level FK)" vertex="1">
+          <mxGeometry height="30" width="1750" x="50" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="pg" parent="1" style="rounded=1;arcSize=5;fillColor=#F1F6FC;strokeColor=#386CA8;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="725" width="970" x="430" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pgcap" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=17;fontColor=#386CA8;fontStyle=1;spacing=4;" value="POSTGRESQL · operational entities" vertex="1">
+          <mxGeometry height="30" width="940" x="445" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;arcSize=5;fillColor=#ECFAFA;strokeColor=#287E8C;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="725" width="340" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="s3cap" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=17;fontColor=#287E8C;fontStyle=1;spacing=4;" value="AWS S3 · event datasets" vertex="1">
+          <mxGeometry height="34" width="310" x="55" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="sheets" parent="1" style="rounded=1;arcSize=5;fillColor=#FFF6EA;strokeColor=#B46A22;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="275" width="1360" x="40" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="sheetscap" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=17;fontColor=#B46A22;fontStyle=1;spacing=4;" value="GOOGLE SHEETS · business datasets" vertex="1">
+          <mxGeometry height="34" width="1330" x="55" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="108" width="250" x="460" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="users_title" connectable="0" parent="users" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="users" vertex="1">
+          <mxGeometry height="40" width="250" as="geometry" />
+        </mxCell>
+        <mxCell id="users_0" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="user_id PK" vertex="1">
+          <mxGeometry height="25" width="250" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="users_1" connectable="0" parent="users" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="email UQ" vertex="1">
+          <mxGeometry height="25" width="250" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="108" width="250" x="460" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_title" connectable="0" parent="restaurants" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="restaurants" vertex="1">
+          <mxGeometry height="40" width="250" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_0" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="restaurant_id PK" vertex="1">
+          <mxGeometry height="25" width="250" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurants_1" connectable="0" parent="restaurants" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="restaurant_name" vertex="1">
+          <mxGeometry height="25" width="250" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="108" width="250" x="460" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_title" connectable="0" parent="couriers" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="couriers" vertex="1">
+          <mxGeometry height="40" width="250" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_0" connectable="0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="courier_id PK" vertex="1">
+          <mxGeometry height="25" width="250" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="couriers_1" connectable="0" parent="couriers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="vehicle_type" vertex="1">
+          <mxGeometry height="25" width="250" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="183" width="255" x="810" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_title" connectable="0" parent="orders" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="orders" vertex="1">
+          <mxGeometry height="40" width="255" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_0" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="order_id PK" vertex="1">
+          <mxGeometry height="25" width="255" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_1" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="user_id FK" vertex="1">
+          <mxGeometry height="25" width="255" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_2" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="restaurant_id FK" vertex="1">
+          <mxGeometry height="25" width="255" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_3" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="courier_id FK ?" vertex="1">
+          <mxGeometry height="25" width="255" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="orders_4" connectable="0" parent="orders" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="promo_code ?" vertex="1">
+          <mxGeometry height="25" width="255" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="108" width="235" x="1135" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_title" connectable="0" parent="order_items" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="order_items" vertex="1">
+          <mxGeometry height="40" width="235" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_0" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="order_item_id PK" vertex="1">
+          <mxGeometry height="25" width="235" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="order_items_1" connectable="0" parent="order_items" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="order_id FK" vertex="1">
+          <mxGeometry height="25" width="235" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="payments" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#386CA8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="108" width="235" x="1135" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_title" connectable="0" parent="payments" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#386CA8;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="payments" vertex="1">
+          <mxGeometry height="40" width="235" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_0" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="payment_id PK" vertex="1">
+          <mxGeometry height="25" width="235" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="payments_1" connectable="0" parent="payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=1;" value="order_id FK" vertex="1">
+          <mxGeometry height="25" width="235" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="app_events" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#287E8C;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="208" width="280" x="70" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="app_events_title" connectable="0" parent="app_events" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#287E8C;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="app_events" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry" />
+        </mxCell>
+        <mxCell id="app_events_0" connectable="0" parent="app_events" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="event_id [ID]" vertex="1">
+          <mxGeometry height="25" width="280" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="app_events_1" connectable="0" parent="app_events" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="session_id" vertex="1">
+          <mxGeometry height="25" width="280" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="app_events_2" connectable="0" parent="app_events" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="user_id" vertex="1">
+          <mxGeometry height="25" width="280" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="app_events_3" connectable="0" parent="app_events" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="restaurant_id" vertex="1">
+          <mxGeometry height="25" width="280" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="app_events_4" connectable="0" parent="app_events" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="order_id" vertex="1">
+          <mxGeometry height="25" width="280" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="app_events_5" connectable="0" parent="app_events" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="promo_code" vertex="1">
+          <mxGeometry height="25" width="280" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="driver_gps_pings" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#287E8C;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="158" width="280" x="70" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="driver_gps_pings_title" connectable="0" parent="driver_gps_pings" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#287E8C;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="driver_gps_pings" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry" />
+        </mxCell>
+        <mxCell id="driver_gps_pings_0" connectable="0" parent="driver_gps_pings" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="ping_id [ID]*" vertex="1">
+          <mxGeometry height="25" width="280" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="driver_gps_pings_1" connectable="0" parent="driver_gps_pings" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="courier_id" vertex="1">
+          <mxGeometry height="25" width="280" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="driver_gps_pings_2" connectable="0" parent="driver_gps_pings" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="order_id" vertex="1">
+          <mxGeometry height="25" width="280" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="driver_gps_pings_3" connectable="0" parent="driver_gps_pings" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="ping_timestamp" vertex="1">
+          <mxGeometry height="25" width="280" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurant_commission_contracts" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B46A22;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="133" width="310" x="60" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurant_commission_contracts_title" connectable="0" parent="restaurant_commission_contracts" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#B46A22;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="Restaurant commission contracts" vertex="1">
+          <mxGeometry height="40" width="310" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurant_commission_contracts_0" connectable="0" parent="restaurant_commission_contracts" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="contract_id [ID]" vertex="1">
+          <mxGeometry height="25" width="310" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurant_commission_contracts_1" connectable="0" parent="restaurant_commission_contracts" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="restaurant_id" vertex="1">
+          <mxGeometry height="25" width="310" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="restaurant_commission_contracts_2" connectable="0" parent="restaurant_commission_contracts" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="effective_from / effective_to" vertex="1">
+          <mxGeometry height="25" width="310" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="courier_shifts_incentives" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B46A22;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="133" width="310" x="390" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="courier_shifts_incentives_title" connectable="0" parent="courier_shifts_incentives" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#B46A22;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="Courier shifts &amp; incentives" vertex="1">
+          <mxGeometry height="40" width="310" as="geometry" />
+        </mxCell>
+        <mxCell id="courier_shifts_incentives_0" connectable="0" parent="courier_shifts_incentives" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="shift_id [ID]" vertex="1">
+          <mxGeometry height="25" width="310" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="courier_shifts_incentives_1" connectable="0" parent="courier_shifts_incentives" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="courier_id" vertex="1">
+          <mxGeometry height="25" width="310" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="courier_shifts_incentives_2" connectable="0" parent="courier_shifts_incentives" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="shift_start_ts / shift_end_ts" vertex="1">
+          <mxGeometry height="25" width="310" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="support_refunds_disputes" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B46A22;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="133" width="310" x="720" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="support_refunds_disputes_title" connectable="0" parent="support_refunds_disputes" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#B46A22;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="Support refunds &amp; disputes" vertex="1">
+          <mxGeometry height="40" width="310" as="geometry" />
+        </mxCell>
+        <mxCell id="support_refunds_disputes_0" connectable="0" parent="support_refunds_disputes" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="ticket_id [ID]" vertex="1">
+          <mxGeometry height="25" width="310" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="support_refunds_disputes_1" connectable="0" parent="support_refunds_disputes" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="order_id" vertex="1">
+          <mxGeometry height="25" width="310" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="support_refunds_disputes_2" connectable="0" parent="support_refunds_disputes" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="refund_amount / status" vertex="1">
+          <mxGeometry height="25" width="310" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="marketing_campaigns_promos" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B46A22;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="133" width="330" x="1050" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="marketing_campaigns_promos_title" connectable="0" parent="marketing_campaigns_promos" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#B46A22;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" value="Marketing campaigns &amp; promos" vertex="1">
+          <mxGeometry height="40" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="marketing_campaigns_promos_0" connectable="0" parent="marketing_campaigns_promos" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="campaign_promo_id [ID]" vertex="1">
+          <mxGeometry height="25" width="330" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="marketing_campaigns_promos_1" connectable="0" parent="marketing_campaigns_promos" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="promo_code" vertex="1">
+          <mxGeometry height="25" width="330" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="marketing_campaigns_promos_2" connectable="0" parent="marketing_campaigns_promos" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=12;fontSize=13;fontColor=#142A41;fontStyle=0;" value="start_date / end_date" vertex="1">
+          <mxGeometry height="25" width="330" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="lu" edge="1" parent="1" source="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=4;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.2;" target="orders" value="user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lr" edge="1" parent="1" source="restaurants" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=4;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.45;" target="orders" value="restaurant_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lc" edge="1" parent="1" source="couriers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=4;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.8;" target="orders" value="courier_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="li" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=4;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" target="order_items" value="order_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lp" edge="1" parent="1" source="orders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=4;strokeColor=#386CA8;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.75;entryX=0;entryY=0.5;" target="payments" value="order_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae_u" edge="1" parent="1" source="app_events" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=1;exitY=0.2;entryX=0;entryY=0.25;flowAnimation=1;" target="users" value="user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae_r" edge="1" parent="1" source="app_events" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=1;exitY=0.7;entryX=0;entryY=0.5;flowAnimation=1;" target="restaurants" value="restaurant_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae_o" edge="1" parent="1" source="app_events" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=1;exitY=0.05;entryX=0.3;entryY=0;flowAnimation=1;" target="orders" value="order_id">
+          <mxGeometry relative="1" x="-0.0012" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="400" y="140" />
+              <mxPoint x="885" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gps_c" edge="1" parent="1" source="driver_gps_pings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="couriers" value="courier_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_o" edge="1" parent="1" source="driver_gps_pings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=1;exitY=0.9;entryX=0.25;entryY=1;flowAnimation=1;" target="orders" value="order_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="760" />
+              <mxPoint x="874" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cc_r" edge="1" parent="1" source="restaurant_commission_contracts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=0.5;exitY=0;entryX=0.15;entryY=1;flowAnimation=1;" target="restaurants" value="restaurant_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="835" />
+              <mxPoint x="400" y="835" />
+              <mxPoint x="400" y="510" />
+              <mxPoint x="497" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sh_c" edge="1" parent="1" source="courier_shifts_incentives" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;flowAnimation=1;" target="couriers" value="courier_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="su_o" edge="1" parent="1" source="support_refunds_disputes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=0.5;exitY=0;entryX=0.55;entryY=1;flowAnimation=1;" target="orders" value="order_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pr_o" edge="1" parent="1" source="marketing_campaigns_promos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=0.5;exitY=0;entryX=0.85;entryY=1;flowAnimation=1;" target="orders" value="promo_code">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pr_a" edge="1" parent="1" source="marketing_campaigns_promos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B46A22;fontSize=12;fontColor=#26384F;labelBackgroundColor=#F8FAFC;dashed=1;dashPattern=7 5;startArrow=none;endArrow=none;exitX=0.1;exitY=1;entryX=0;entryY=0.5;flowAnimation=1;" target="app_events" value="promo_code">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1083" y="1143" />
+              <mxPoint x="22" y="1143" />
+              <mxPoint x="22" y="296" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="noteshead" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=21;fontColor=#173B63;fontStyle=1;spacing=4;" value="Relationship notes" vertex="1">
+          <mxGeometry height="42" width="360" x="1440" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="notes1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=light-dark(#334155,#FFFFFF);fontStyle=0;spacing=4;" value="PK / FK / UQ = verified PostgreSQL constraints. [ID] = source identifier, not a declared key." vertex="1">
+          <mxGeometry height="108" width="355" x="1440" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="notes2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=light-dark(#334155,#FFFFFF);fontStyle=0;spacing=4;" value="832 extra GPS records shared existing ping IDs. We kept them in the raw data and removed the extra versions when preparing the final GPS table." vertex="1">
+          <mxGeometry height="120" width="355" x="1440" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="notes3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=light-dark(#334155,#FFFFFF);fontStyle=0;spacing=4;" value="220 support tickets did not have matching orders. We kept these records and marked them as unmatched." vertex="1">
+          <mxGeometry height="110" width="355" x="1440" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="notes4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=light-dark(#334155,#FFFFFF);fontStyle=0;spacing=4;" value="The same promo code may appear in different campaigns. We need to check the campaign dates to identify the correct promotion." vertex="1">
+          <mxGeometry height="125" width="355" x="1440" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="notes5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=light-dark(#334155,#FFFFFF);fontStyle=0;spacing=4;" value="We use the restaurant ID, courier ID and relevant dates or times to find the correct commission contract or courier shift for each order." vertex="1">
+          <mxGeometry height="115" width="355" x="1440" y="698" as="geometry" />
+        </mxCell>
+        <mxCell id="notes6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontColor=light-dark(#334155,#FFB366);fontStyle=0;spacing=4;" value="&lt;p&gt;&lt;b style=&quot;color: light-dark(rgb(51, 65, 85), rgb(102, 178, 255));&quot;&gt;Blue solid lines: Relationships enforced by PostgreSQL.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Yellow dashed lines: Records connected using matching information from different data sources.&lt;/b&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="125" width="355" x="1440" y="925" as="geometry" />
+        </mxCell>
+        <mxCell id="nfqGaibAF2yRTv6LBq8z-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#000000,#FFFFFF);" value="TA session ID helps us group activities performed during the same visit to the app." vertex="1">
+          <mxGeometry height="40" width="330" x="1440" y="850" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

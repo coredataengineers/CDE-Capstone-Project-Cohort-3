@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: google_sheets
+    description: "Business and operational data from Google Sheets."
+    database: CDEBITE_DB
+    schema: RAW
+
+    tables:
+      - name: restaurant_commission_contracts
+      - name: courier_shifts_incentives
+      - name: support_refunds_disputes
+      - name: marketing_campaigns_promos

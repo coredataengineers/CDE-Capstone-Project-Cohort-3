@@ -1,0 +1,226 @@
+version: 2
+models:
+- name: stg_users
+  description: Standardized users records from postgres.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: user_id
+    description: Business identifier for users.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null
+- name: stg_restaurants
+  description: Standardized restaurants records from postgres.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: restaurant_id
+    description: Business identifier for restaurants.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null
+  - name: latitude
+    data_tests:
+    - dbt_expectations.expect_column_values_to_be_between:
+        arguments:
+          min_value: -90
+          max_value: 90
+        config:
+          severity: warn
+  - name: longitude
+    data_tests:
+    - dbt_expectations.expect_column_values_to_be_between:
+        arguments:
+          min_value: -180
+          max_value: 180
+        config:
+          severity: warn
+- name: stg_orders
+  description: Standardized orders records from postgres.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: order_id
+    description: Business identifier for orders.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null
+  - name: user_id
+    data_tests:
+    - relationships:
+        arguments:
+          to: ref('stg_users')
+          field: user_id
+        config:
+          severity: warn
+  - name: restaurant_id
+    data_tests:
+    - relationships:
+        arguments:
+          to: ref('stg_restaurants')
+          field: restaurant_id
+        config:
+          severity: warn
+  - name: courier_id
+    data_tests:
+    - relationships:
+        arguments:
+          to: ref('stg_couriers')
+          field: courier_id
+        config:
+          severity: warn
+- name: stg_order_items
+  description: Standardized order_items records from postgres.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: order_item_id
+    description: Business identifier for order_items.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null
+  - name: order_id
+    data_tests:
+    - relationships:
+        arguments:
+          to: ref('stg_orders')
+          field: order_id
+        config:
+          severity: warn
+- name: stg_payments
+  description: Standardized payments records from postgres.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: payment_id
+    description: Business identifier for payments.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null
+  - name: order_id
+    data_tests:
+    - relationships:
+        arguments:
+          to: ref('stg_orders')
+          field: order_id
+        config:
+          severity: warn
+- name: stg_couriers
+  description: Standardized couriers records from postgres.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: courier_id
+    description: Business identifier for couriers.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null

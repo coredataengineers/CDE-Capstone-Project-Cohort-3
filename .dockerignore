@@ -1,0 +1,42 @@
+.git
+.gitignore
+.venv
+**/.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+
+# Credentials
+.env
+.env.*
+**/.env
+**/.env.*
+secrets/
+**/secrets/
+.aws/
+**/.aws/
+**/*.p8
+**/*.pem
+**/*.key
+**/profiles.yml
+
+# Terraform
+terraform/
+**/.terraform/
+**/*.tfstate*
+**/*.tfvars
+
+# Airflow-generated files
+airflow/logs/
+
+# dbt-generated files
+**/target/
+**/dbt_packages/
+**/logs/
+**/.user.yml
+
+# Documentation and local data
+docs/
+data/
+**/*.parquet

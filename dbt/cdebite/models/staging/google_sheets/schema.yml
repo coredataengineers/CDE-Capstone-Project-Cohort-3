@@ -1,0 +1,138 @@
+version: 2
+models:
+- name: stg_restaurant_commission_contracts
+  description: Standardized restaurant_commission_contracts records from google_sheets.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: contract_id
+    description: Business identifier for restaurant_commission_contracts.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null
+  - name: restaurant_id
+    data_tests:
+    - relationships:
+        arguments:
+          to: ref('stg_restaurants')
+          field: restaurant_id
+        config:
+          severity: warn
+- name: stg_courier_shifts_incentives
+  description: Standardized courier_shifts_incentives records from google_sheets.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: shift_id
+    description: Business identifier for courier_shifts_incentives.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null
+  - name: courier_id
+    data_tests:
+    - relationships:
+        arguments:
+          to: ref('stg_couriers')
+          field: courier_id
+        config:
+          severity: warn
+- name: stg_support_refunds_disputes
+  description: Standardized support_refunds_disputes records from google_sheets.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: ticket_id
+    description: Business identifier for support_refunds_disputes.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null
+  - name: order_id
+    data_tests:
+    - relationships:
+        arguments:
+          to: ref('stg_orders')
+          field: order_id
+        config:
+          severity: warn
+- name: stg_marketing_campaigns_promos
+  description: Standardized marketing_campaigns_promos records from google_sheets.
+  data_tests:
+  - dbt_utils.unique_combination_of_columns:
+      arguments:
+        combination_of_columns:
+        - sf_source_file
+        - sf_source_row_number
+  columns:
+  - name: campaign_promo_id
+    description: Business identifier for marketing_campaigns_promos.
+    data_tests:
+    - not_null
+    - unique:
+        config:
+          severity: warn
+  - name: sf_source_file
+    data_tests:
+    - not_null
+  - name: sf_source_row_number
+    data_tests:
+    - not_null
+  - name: sf_file_content_key
+    data_tests:
+    - not_null
+  - name: sf_loaded_at
+    data_tests:
+    - not_null

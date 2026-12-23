@@ -1,0 +1,33 @@
+[project]
+name = "cde-capstone-project-cohort-3"
+version = "0.1.0"
+description = "An end-to-end production data platform for CDEBite"
+readme = "README.md"
+authors = [
+    { name = "Salome Gabriel", email = "salchosen18@gmail.com" }
+]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "boto3>=1.44.23",
+    "dbt-core>=1.12.8",
+    "dbt-snowflake>=1.12.6",
+    "google-api-python-client>=2.204.1",
+    "google-auth>=2.63.5",
+    "psycopg[binary]>=3.3.10",
+    "pyarrow>=26.0.1",
+    "pydantic-settings>=2.16.4",
+    "snowflake-connector-python>=5.4.0",
+]
+
+[tool.uv.build-backend]
+module-name = "cdebite"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]

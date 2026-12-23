@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: s3
+    description: "Application events and driver GPS telemetry."
+    database: CDEBITE_DB
+    schema: RAW
+
+    tables:
+      - name: app_events
+      - name: driver_gps_pings

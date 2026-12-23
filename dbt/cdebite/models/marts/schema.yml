@@ -1,0 +1,96 @@
+version: 2
+models:
+- name: fct_orders
+  description: 'One record per order containing financial, operational and delivery
+    performance measures.
+
+    '
+  columns:
+  - name: order_id
+    description: Unique business identifier for an order.
+    data_tests:
+    - not_null
+    - unique
+    entity:
+      name: order_record
+      type: primary
+  - name: order_status
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - delivered
+          - cancelled
+          - placed
+          - picked_up
+          - preparing
+    dimension:
+      type: categorical
+  - name: order_date
+    granularity: day
+    dimension:
+      type: time
+  - name: currency
+    dimension:
+      type: categorical
+  semantic_model:
+    enabled: true
+  agg_time_dimension: order_date
+  metrics:
+  - name: total_orders
+    label: Total Orders
+    type: simple
+    agg: count
+    expr: order_id
+  - name: delivered_orders
+    label: Delivered Orders
+    type: simple
+    agg: sum
+    expr: CASE WHEN is_delivered THEN 1 ELSE 0 END
+  - name: cancelled_orders
+    label: Cancelled Orders
+    type: simple
+    agg: sum
+    expr: CASE WHEN is_cancelled THEN 1 ELSE 0 END
+  - name: successful_payments_eur
+    label: Successful Payments EUR
+    type: simple
+    agg: sum
+    expr: "CASE WHEN currency = 'EUR'\n        AND currency_count = 1\n        THEN\
+      \ successful_payment_amount END"
+  - name: average_delivered_order_value
+    label: Average Delivered Order Value
+    type: simple
+    agg: average
+    expr: CASE WHEN is_delivered THEN total_amount END
+  - name: average_delivery_minutes
+    label: Average Delivery Minutes
+    type: simple
+    agg: average
+    expr: "CASE WHEN is_delivered\n        THEN total_delivery_minutes END"
+  - name: estimated_matched_contribution
+    label: Estimated Contribution for Matched Orders
+    type: simple
+    agg: sum
+    expr: estimated_contribution_before_peak_bonus
+  - name: orders_with_contribution
+    label: Orders with Contribution Estimate
+    type: simple
+    agg: count
+    expr: estimated_contribution_before_peak_bonus
+  - name: cancellation_rate
+    label: Cancellation Rate
+    type: ratio
+    numerator: cancelled_orders
+    denominator: total_orders
+  - name: delivery_completion_rate
+    label: Delivery Completion Rate
+    type: ratio
+    numerator: delivered_orders
+    denominator: total_orders
+  - name: contribution_coverage
+    label: Contribution Coverage
+    type: ratio
+    numerator: orders_with_contribution
+    denominator: delivered_orders
